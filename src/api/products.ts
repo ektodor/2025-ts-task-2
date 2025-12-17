@@ -61,7 +61,7 @@ productApi.interceptors.response.use(
 // - 回傳值是 Promise<AxiosResponse<GetProductsResponse>>
 
 export const apiGetProducts = (params: {
-  page?: number
+  page?: string
   category?: string
 }): Promise<AxiosResponse<TGetProductsResponse>> =>
   productApi.get(`/v2/api/${API_PATH}/admin/products`, {

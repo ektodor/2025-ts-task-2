@@ -51,7 +51,7 @@ const pagination = ref<TPagination>({
 const getProducts = async () => {
   try {
     const res = await apiGetProducts({
-      page: Number.parseInt(currentPage.value),
+      page: currentPage.value,
     })
 
     products.value = res.data.products
@@ -91,8 +91,11 @@ const tempProduct = ref<TProductData>(getInitialProductData())
 const openModal = (product: TProductData | null = null) => {
   if (product) {
     tempProduct.value = { ...product, imagesUrl: product.imagesUrl ? [...product.imagesUrl] : [''] }
+  } else {
+    // 使用新增按鈕時清空 temp 資料。（點擊編輯後，點擊新增會有編輯的資料）
+    tempProduct.value = getInitialProductData()
   }
-
+  console.log(tempProduct.value)
   productModalRef.value?.openModal()
 }
 

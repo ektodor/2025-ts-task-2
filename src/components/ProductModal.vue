@@ -308,9 +308,9 @@ defineExpose({
                       <i class="fas fa-times"></i>
                     </button>
                   </div>
-
+                  <!-- 因為測試六角 api 時，新增的測試資料大於4筆，所以這裡會出錯 -->
                   <div
-                    v-for="i in 4 - uploadedImages.length"
+                    v-for="i in 4 - (uploadedImages.length > 4 ? 4 : uploadedImages.length)"
                     :key="'placeholder-' + i"
                     class="image-preview-thumbnail-container"
                   >
