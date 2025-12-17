@@ -81,7 +81,11 @@ const handleLogin = async () => {
                   >
                     登入
                   </button>
-                  <button type="button" class="btn btn-outline-dark rounded-lg py-2">回首頁</button>
+                  <a
+                    href="https://ektodor.github.io/ts-final-front/#/"
+                    class="btn btn-outline-dark rounded-lg py-2"
+                    >回首頁</a
+                  >
                 </div>
               </form>
             </div>
