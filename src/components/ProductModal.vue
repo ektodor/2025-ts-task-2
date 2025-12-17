@@ -128,7 +128,6 @@ const saveProduct = async () => {
     resetImages([])
     closeModal()
   } catch (error) {
-    console.log(error)
     alert('新增/編輯產品失敗')
   } finally {
     isLoading.value = false

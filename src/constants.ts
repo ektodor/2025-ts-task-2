@@ -7,4 +7,8 @@ export const sidebarData = [
     path: '/order-management',
     name: '訂單管理',
   },
+  {
+    path: '/coupon-management',
+    name: '優惠卷管理',
+  },
 ] as const
